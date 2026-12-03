@@ -30,7 +30,7 @@ Vb=-88.76 mm/s
 ## Output
 <img width="1122" height="798" alt="Screenshot 2026-12-03 103114" src="https://github.com/user-attachments/assets/79cdb3de-1fd9-4c26-a2b0-53e1d6756655" />
 <img width="1142" height="442" alt="Screenshot 2026-12-03 103148" src="https://github.com/user-attachments/assets/baacd809-634d-40e0-8361-17c0935de08f" />
-### RESULT:
+## RESULT:
  Thus the displacement & velocity analysis for the given four chain mechanism is simulated
 
 ### Name:Dharshini S
